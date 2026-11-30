@@ -120,3 +120,21 @@ python scripts/worklog_template.py --year 2026 --no-desc --output full_2026_bare
 ## License
 
 保留所有权利。本技能内容与脚本供个人学习与工作使用。
+
+---
+
+## ☕ 赞赏一下
+
+这个项目是我利用业余时间一点点磨出来的。如果它帮你省下了时间、少踩了一个坑，**赏赐一块钱**，让我去买杯奶茶，可好？感谢您了 ~
+
+<div align="center">
+  <img src="./img/zhifubao.png" width="200" height="200" alt="支付宝收款码" />
+  <img src="./img/wechat.png" width="200" height="200" alt="微信收款码" />
+</div>
+
+## 📖 更多智慧结晶
+
+这些项目背后的设计思路、踩坑记录和完整复盘，我都写在 GitHub 博客 **[大猫赛博历险记](https://qingyuanlee.github.io/)** 里了。
+如果这里的内容对你有启发，欢迎去博客继续逛，那里有更系统的沉淀，一起学习进步。
+
+👉 https://qingyuanlee.github.io/
